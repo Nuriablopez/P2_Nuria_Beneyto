@@ -155,6 +155,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyFast
   agent: {fileID: 0}
   player: {fileID: 0}
+  anim: {fileID: 0}
+  damageToPlayer: 20
   fastSpeed: 7
 --- !u!195 &32616690
 NavMeshAgent:
@@ -1152,6 +1154,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   agent: {fileID: 0}
   player: {fileID: 0}
+  anim: {fileID: 0}
+  damageToPlayer: 20
 --- !u!114 &773321472
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1335,6 +1339,51 @@ MonoBehaviour:
   textoVida: {fileID: 1157099539}
   textoEnemigos: {fileID: 1779905074}
   playerHealth: {fileID: 405198586}
+--- !u!1 &1060380675
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1060380677}
+  - component: {fileID: 1060380676}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1060380676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060380675}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec27744cd608a7547a1ad0b9216b49ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  panelVictoria: {fileID: 1414695746}
+--- !u!4 &1060380677
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1060380675}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.07433, y: 1.48173, z: 0.49443}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1157099537
 GameObject:
   m_ObjectHideFlags: 0
@@ -1721,6 +1770,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyPatrol
   agent: {fileID: 0}
   player: {fileID: 0}
+  anim: {fileID: 0}
+  damageToPlayer: 20
   patrolPoints:
   - {fileID: 2068027660}
   - {fileID: 2121211305}
@@ -2149,3 +2200,4 @@ SceneRoots:
   - {fileID: 2121211305}
   - {fileID: 975559099}
   - {fileID: 1940284276}
+  - {fileID: 1060380677}
